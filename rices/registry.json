@@ -1,6 +1,28 @@
 {
   "rices": [
     {
+      "accent": "#f0ba6c",
+      "author": "SpaceCrafter29",
+      "description": "Lionel Royer's Vercingetorix before Caesar (1899), toned to warm sepia across the whole desktop, with \"Alea iacta est.\" set in the haze above the battlefield. The colours come from the painting: dark bronze, ivory and gold. It is made for the Waage bar, Pill Dock and Pill Launcher from the Store, so install those three first.\n\nWallpaper: Lionel Royer, \"Vercingétorix jette ses armes aux pieds de Jules César\" (1899), public domain; scan via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lionel_Royer._Vercing%C3%A9torix_devant_C%C3%A9sar._G.41040.jpg), cropped and toned.\n\nChanges your colours, windows, bar and shell, launcher, desktop widgets, wallpaper, cursor, fastfetch and lock screen. Never your keys, window rules or startup programs. You can undo it.",
+      "id": "caesar",
+      "manifest": "manifest.json",
+      "manifestSha256": "326a83e8a3f0993b166dcd41c3743023c4f1e8c7a09520faca38265bae0a5154",
+      "name": "Caesar",
+      "official": false,
+      "path": "rices/caesar",
+      "preview": "preview.webp",
+      "screenshots": [
+        "screenshots/1.webp"
+      ],
+      "summary": "Lionel Royer's Vercingetorix before Caesar (1899), toned to warm sepia across the whole desktop, with \"Alea iacta est.\" ",
+      "surface": "#0e0a06",
+      "tags": [
+        "adwaita"
+      ],
+      "upstream": "https://github.com/SpaceCrafter29",
+      "version": "1.0.0"
+    },
+    {
       "accent": "#9fc7fb",
       "author": "Coolguy0405",
       "description": "A Luminating Black hole encapsulating your desktop. Black and white monochrome and minimal\n\nWallpaper: Fraxity - Coolguy0405\n\nChanges your colours, windows, bar and shell, launcher, desktop widgets, terminal prompt, wallpaper and lock screen. Never your keys, window rules or startup programs. You can undo it.",

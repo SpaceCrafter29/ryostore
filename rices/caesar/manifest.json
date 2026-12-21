@@ -1,0 +1,65 @@
+{
+  "category": "rices",
+  "destination": "ryoku/rices/caesar",
+  "files": [
+    {
+      "destination": "fastfetch.jsonc",
+      "install": true,
+      "mode": "0644",
+      "sha256": "4b150e4475404249c91bc614971191c530b13e4c1e80e51aea33a5905978b79f",
+      "size": 2730,
+      "source": "fastfetch.jsonc"
+    },
+    {
+      "destination": "hero.jpg",
+      "install": true,
+      "mode": "0644",
+      "sha256": "793eaabe27a684be82298c82dc710d28ff85073112236e5275a883eea51c13a9",
+      "size": 543367,
+      "source": "hero.jpg"
+    },
+    {
+      "destination": "item.toml",
+      "install": false,
+      "mode": "0644",
+      "sha256": "1a2a060d9d088115ded3e8bda19054790aa139248e35a4ab8b399f3af39531d3",
+      "size": 899,
+      "source": "item.toml"
+    },
+    {
+      "destination": "preview.webp",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8801628a561f57a8b3f545ac357f50f8414e9c9c62829755705456ca81118635",
+      "size": 670374,
+      "source": "preview.webp"
+    },
+    {
+      "destination": "rice.json",
+      "install": true,
+      "mode": "0644",
+      "sha256": "c96c1131570916d04551b519b722535b9945100ac8bdac6f554e263b5ff72216",
+      "size": 169991,
+      "source": "rice.json"
+    },
+    {
+      "destination": "screenshots/1.webp",
+      "install": false,
+      "mode": "0644",
+      "sha256": "8fa16ba724d9b7bf7f5ed29e3f4312094c9bed74bce5558827eaa23d21d12c87",
+      "size": 573704,
+      "source": "screenshots/1.webp"
+    },
+    {
+      "destination": "wall.webp",
+      "install": true,
+      "mode": "0644",
+      "sha256": "0ec1eb498773e8797657d6dac898d6c8e370e5dce7f766c09c615c99d8d3f563",
+      "size": 2703672,
+      "source": "wall.webp"
+    }
+  ],
+  "id": "caesar",
+  "schema": 1,
+  "version": "1.0.0"
+}
